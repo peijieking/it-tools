@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import { ref, watchEffect } from 'vue';
+import { useStorage } from '@vueuse/core';
 import figlet from 'figlet';
 import TextareaCopyable from '@/components/TextareaCopyable.vue';
 
